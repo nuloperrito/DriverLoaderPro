@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>DriverLoaderProClass</class>
+ <widget class="QMainWindow" name="DriverLoaderProClass">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>500</width>
+    <height>400</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Driver Loader Pro</string>
+  </property>
+  <property name="windowIcon">
+   <iconset resource="DriverLoaderPro.qrc">
+    <normaloff>:/DriverLoaderPro/girasol.ico</normaloff>:/DriverLoaderPro/girasol.ico</iconset>
+  </property>
+  <widget class="QWidget" name="centralWidget">
+   <layout class="QVBoxLayout" name="mainVerticalLayout">
+    <item>
+     <layout class="QHBoxLayout" name="topHorizontalLayout" stretch="1,1">
+      <item>
+       <layout class="QVBoxLayout" name="leftControlsLayout">
+        <item>
+         <layout class="QHBoxLayout" name="fileLayout">
+          <item>
+           <widget class="QLineEdit" name="Driver_Path_lineEdit"/>
+          </item>
+          <item>
+           <widget class="QPushButton" name="Open_File_Button">
+            <property name="text">
+             <string>File</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="loadOptionsLayout">
+          <item>
+           <widget class="QCheckBox" name="MiniFilter_checkBox">
+            <property name="text">
+             <string>Minifilter</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QCheckBox" name="_Nt_Load_checkBox">
+            <property name="text">
+             <string>NT Load</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="loadOptionsSpacer">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QGridLayout" name="driverActionsLayout">
+          <item row="0" column="0">
+           <widget class="QPushButton" name="Register_Driver_Button">
+            <property name="text">
+             <string>Register Driver</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QPushButton" name="Start_Driver_Button">
+            <property name="text">
+             <string>Start Driver</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QPushButton" name="UnRegister_Driver_Button">
+            <property name="text">
+             <string>UnRegister Driver</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QPushButton" name="Stop_Driver_Button">
+            <property name="text">
+             <string>Stop Driver</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QFormLayout" name="paramsFormLayout">
+          <item row="0" column="0">
+           <widget class="QLabel" name="Control">
+            <property name="text">
+             <string>Control Code</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <layout class="QHBoxLayout" name="controlCodeLayout">
+            <item>
+             <widget class="QLineEdit" name="Control_LineEdit"/>
+            </item>
+            <item>
+             <widget class="QCheckBox" name="Hex_checkBox">
+              <property name="text">
+               <string>Hex</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_2">
+            <property name="text">
+             <string>Input</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLineEdit" name="Input_lineEdit"/>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="label_3">
+            <property name="text">
+             <string>Input Buffer Size</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <widget class="QLineEdit" name="Input_Size_LineEdit"/>
+          </item>
+          <item row="4" column="0">
+           <widget class="QLabel" name="label_4">
+            <property name="text">
+             <string>Output Buffer Size</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="1">
+           <widget class="QLineEdit" name="Output_Size_LineEdit"/>
+          </item>
+          <item row="5" column="0">
+           <widget class="QLabel" name="Control_2">
+            <property name="text">
+             <string>Device Name</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="1">
+           <widget class="QLineEdit" name="Device_Name_LineEdit"/>
+          </item>
+          <item row="2" column="1">
+           <layout class="QHBoxLayout" name="inputRadioLayout">
+            <item>
+             <widget class="QRadioButton" name="Input_Ascii_Button">
+              <property name="text">
+               <string>Ascii</string>
+              </property>
+              <property name="checked">
+               <bool>true</bool>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QRadioButton" name="Input_Unicode_Button">
+              <property name="text">
+               <string>Unicode</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QRadioButton" name="Input_Hex_Button">
+              <property name="text">
+               <string>Hex</string>
+              </property>
+              <property name="checkable">
+               <bool>true</bool>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QPushButton" name="Send_Button">
+          <property name="text">
+           <string>Send Driver Control</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="leftVerticalSpacer">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>40</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <layout class="QVBoxLayout" name="rightOutputLayout">
+        <item>
+         <widget class="QPlainTextEdit" name="OutPut_TextEdit"/>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="outputRadioLayout">
+          <item>
+           <widget class="QRadioButton" name="Output_Ascii_Button">
+            <property name="text">
+             <string>Ascii</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QRadioButton" name="Output_Unicode_Button">
+            <property name="text">
+             <string>Unicode</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QRadioButton" name="Output_Hex_Button">
+            <property name="text">
+             <string>Hex</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="outputRadioSpacer">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QLabel" name="Error_Lable">
+      <property name="font">
+       <font>
+        <family>Arial</family>
+        <pointsize>11</pointsize>
+       </font>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="scaledContents">
+       <bool>false</bool>
+      </property>
+      <property name="wordWrap">
+       <bool>true</bool>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources>
+  <include location="DriverLoaderPro.qrc"/>
+ </resources>
+ <connections/>
+</ui>
